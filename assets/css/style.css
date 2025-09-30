@@ -1,0 +1,12 @@
+body{
+    background-color: #fcf7f8;
+    /* background-color: #A31621; */
+}
+
+.heading{
+    color: #000000;
+    text-align: center;
+    background-color: #A31621;
+    padding: 170px;
+    font-size: 1.5em;
+}
